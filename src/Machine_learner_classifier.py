@@ -8,3 +8,7 @@ def train_model(X, y):
     model.fit(X, y)
     joblib.dump(model, "models/ponzi_classifier.pkl")
     return model
+def load_model():
+    return joblib.load("models/ponzi_classifier.pkl")
+def predict(model, value):
+    return model.predict([[value]])[0]
