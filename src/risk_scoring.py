@@ -7,5 +7,5 @@ def calculate_risk(anomaly_flag, centrality, ml_probability, diligence_score):
         (0.25 * centrality) +
         (0.3 * ml_probability) +
         (0.15 * diligence_score),
-        2
+        
     )
